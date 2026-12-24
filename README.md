@@ -6,6 +6,10 @@ This is the page for the map of writing systems I have spent the past 6 months w
 
 The example sentence "The sun shines over our land." is meant to showcase the glyphs of each writing system in a natural and sufficiently extensive environment, along with the punctuation. Admittedly, using over 160 book sources for grammar and vocabulary would be a monumental task to to proof-read, yet even if it were the proverbial Jabberwocky, this way to showcase is robust enough that it would still achieve its stated aim of demonstrating the scripts themselves.
 
+This project has only been made possible thanks to two of the most significant maps; Without them, I would not have embarked on this journey -
+1) Dofraaa (2026). https://commons.wikimedia.org/wiki/File:Map_of_most_spoken_Language_per_Subdistrict_in_Northeast_India.png
+2) Richard Gilbert Zheng Wei Chen (2024). https://commons.wikimedia.org/wiki/File:中国各自治地区及其指定的少数民族_China's_Autonomous_Regions_and_its_Designated_Ethnic_Minority.png
+
 The downloadable maps can be found on the Releases page.
 
 https://github.com/Adunayan/Largest-map-of-writing-systems-of-the-world/releases/tag/v1.0
